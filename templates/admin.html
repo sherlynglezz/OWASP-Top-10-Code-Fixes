@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Admin dashboard · OWASP Login Demo{% endblock %}
+{% block content %}
+  <h1>Admin dashboard</h1>
+  <table>
+    <caption>Local demo accounts</caption>
+    <thead><tr><th scope="col">ID</th><th scope="col">Username</th><th scope="col">Role</th></tr></thead>
+    <tbody>
+      {% for account in accounts %}
+        <tr><td>{{ account.id }}</td><td>{{ account.username }}</td><td>{{ account.role }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}
